@@ -1,0 +1,29 @@
+# Binários
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+stress-test
+
+# Arquivos de teste
+*.test
+*.out
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Documentação (opcional)
+README.md
